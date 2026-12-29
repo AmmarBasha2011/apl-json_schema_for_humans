@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة json_schema_for_humans للغة APL
 
 مكتبة json_schema_for_humans للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json_schema_for_humans`.
